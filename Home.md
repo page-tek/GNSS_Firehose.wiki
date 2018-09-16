@@ -1,3 +1,3 @@
 GNSS Firehose Wiki
 
-[Capturing Data](Capturing_Data)
+[Capturing Data](Capturing-Data)
