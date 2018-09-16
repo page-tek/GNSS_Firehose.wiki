@@ -6,6 +6,8 @@ On a Mint 19 system the following command can be used to capture data from the G
 
 On the current machine in use this TCPDump was not able to keep up with the data packets coming in.
 
-#Gulp
+# Gulp
 
-To be continued....
+More information on Gulp can be found at [https://staff.washington.edu/corey/gulp/](https://staff.washington.edu/corey/gulp/). There a copy of it on Github at [https://github.com/joshenders/gulp](https://github.com/joshenders/gulp).
+
+There is a trick to compiling it. When compiled on a 64bit system it uses the 64bit PCAP library, with is incompatible with the Wireshark on Mint 19 which uses 32bit headers in the PCAP files. It is possible to build with the 32bit PCAP library but the easiest with is to change the make file to set `CFLAGS = -O -DPCAP32_KLUDGE`
