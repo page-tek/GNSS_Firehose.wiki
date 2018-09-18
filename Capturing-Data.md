@@ -14,7 +14,7 @@ There is a trick to compiling it. When compiled on a 64bit system it uses the 64
 
 The command used for Gulp is:
 
-`sudo gulp -i enp2s0 -f "ether host 00:01:02:03:04:09" -r 1024 > outfile.pcap'
+`sudo gulp -i enp2s0 -f "ether host 00:01:02:03:04:09" -r 1024 > outfile.pcap`
 
 The `-r 1024` enables a 1Gb buffer of which 300-700Mb has been seen to be used.
 
