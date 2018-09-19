@@ -12,4 +12,11 @@ GNSS-SDR requires the 2bit packed symbol to be in 'Sign-Magnitude Adjusted' form
 
 _The steam format definitions are from [ION GNSS Metadata Standard](https://github.com/IonMetadataWorkingGroup/GNSS-Metadata-Standard)_
 
-The encoding can be changed by editing two files, quantize.v and histogram.v.
+The encoding can be changed by editing two files, quantize.v and histogram.v. The PC software also need to understand the new mapping so packet2wav_3ch.c will also need to be updated.
+
+# Workflow
+
+For the first test we will use the ibyte input format on GNSS SDR. The updated packet2wav_3ch in this repository will turn each 2bit symbol onto a value of -90,-30,+30 and +90 in an 8bit two's complement format, 8bit I followed by 8bit Q. The command need to convert the data is:
+
+
+This can then be fed into GNSSS-SDR. 
