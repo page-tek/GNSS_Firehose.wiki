@@ -1,4 +1,4 @@
-# TCPDump
+## TCPDump
 
 On a Mint 19 system the following command can be used to capture data from the GNSS Firehose:
 
@@ -6,7 +6,7 @@ On a Mint 19 system the following command can be used to capture data from the G
 
 On the current machine in use this TCPDump was not able to keep up with the data packets coming in. (i5-4590/3.3GHz)
 
-# Gulp
+## Gulp
 
 More information on Gulp can be found at [https://staff.washington.edu/corey/gulp/](https://staff.washington.edu/corey/gulp/). There is copy of it on Github at [https://github.com/joshenders/gulp](https://github.com/joshenders/gulp).
 
@@ -18,4 +18,8 @@ The command used for Gulp is:
 
 The `-r 1024` enables a 1Gb buffer of which 300-700Mb has been seen to be used.
 
-The GNSS Firehose board will output approx 100Mb/s so a file of 100s will turn into 10Gb on disk. 
+The GNSS Firehose board will output approx 100Mb/s so a file of 100s will turn into 10Gb on disk.
+
+## Fixed Destination MAC address
+
+The desination MAC address can be changed in packet_streamer.v. Peter's original code had the broadcast MAC address of FF:FF:FF:FF:FF:FF. This was found to max out the whole home network. The MAC address has been update to send to a single computer. You will need to change this to the MAC address of the computer you are using.  
