@@ -116,6 +116,8 @@ This can then be fed into GNSSS-SDR. The first part of the GNSS-SDR config file 
 
 Channel 1 of the GNSS-Firehose is set up (in this instance) with an LO frequency of 1.584754875GHz. It has a sampling frequency of the down converted signal of 69.984MHz and the packet2wav command converts the 2bit packed data into 8bit ibyte data. The Freq_Xlating_Fir_Filter is used to moved the GPS signal to baseband.
 
+On an i5-4590/3.3GHz machine 60sec data data took 286sec to process.
+
 ## VOLK - trick for young players
 
 GNSS-SDR does some pretty heavy processing. It uses a library called VOLK which provides accelerated maths commands tailored for the particular processor you are using. However VOLK needs to figure out which commands to use. The following command need to be run:
