@@ -8,15 +8,15 @@ Capture the data from the ethernet port by using the command:
 
 `sudo gulp -i enp2s0 -f "ether host 00:01:02:03:04:09" > ch1.pcap`
 
-Gulp's buffer doesn't have to be set as you only need 4 or 4 seconds of data.
+Gulp's buffer doesn't have to be set as you only need 4 or 5 seconds of data.
 
 ## Processing
 
-The packet2ch_stream program takes the PCAP file format out and dumps out a raw stream of data.
+The packet2ch_stream program strips the PCAP file format and dumps out a raw stream of data.
 
 `<ch1.pcap ../fpga/GNSS_Firehose-alan/test/packet2stream > ch1.stream`
 
-This can then be processed by GNUradio.
+This can then be processed by GNU radio.
 
 The flow graph used is shown below:
 
